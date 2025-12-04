@@ -1,0 +1,5 @@
+{
+  "name": "ta position faal",
+  "description": "A high-performance trading interface for CoinEx Futures V2 API, featuring real-time WebSocket pricing, wallet management, and secure order execution.",
+  "requestFramePermissions": []
+}
